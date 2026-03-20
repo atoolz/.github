@@ -32,6 +32,18 @@
 <a href="https://github.com/atoolz/turborepo-vscode-toolkit">
 <img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-tb.svg" width="120" alt="Turborepo Toolkit">
 </a>
+&nbsp;
+<a href="https://github.com/atoolz/yazi-vscode-toolkit">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-ya.svg" width="120" alt="Yazi Toolkit">
+</a>
+&nbsp;
+<a href="https://github.com/atoolz/atuin-vscode-toolkit">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-at.svg" width="120" alt="Atuin Toolkit">
+</a>
+&nbsp;
+<a href="https://github.com/atoolz/kitty-vscode-toolkit">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-kt.svg" width="120" alt="Kitty Toolkit">
+</a>
 </p>
 
 ---
