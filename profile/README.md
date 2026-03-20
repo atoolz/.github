@@ -12,50 +12,27 @@
 
 ## The Periodic Table of Developer Tools
 
-<table align="center">
-<tr>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/atoolz/htmx-vscode-toolkit/main/assets/icon.png" width="48"><br>
-<strong>hx</strong><br>
-<sub>HTMX Toolkit</sub><br>
+<p align="center">
 <a href="https://github.com/atoolz/htmx-vscode-toolkit">
-<img src="https://img.shields.io/visual-studio-marketplace/i/andreahlert.htmx-vscode-toolkit?style=flat-square&label=installs&color=2563eb" alt="installs">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-hx.svg" width="120" alt="HTMX Toolkit">
 </a>
-</td>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/atoolz/zellij-vscode-toolkit/main/assets/icon.png" width="48"><br>
-<strong>Zj</strong><br>
-<sub>Zellij Toolkit</sub><br>
+&nbsp;
 <a href="https://github.com/atoolz/zellij-vscode-toolkit">
-<img src="https://img.shields.io/visual-studio-marketplace/i/andreahlert.zellij-vscode-toolkit?style=flat-square&label=installs&color=9333ea" alt="installs">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-zj.svg" width="120" alt="Zellij Toolkit">
 </a>
-</td>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/atoolz/starship-vscode-toolkit/main/assets/icon.png" width="48"><br>
-<strong>St</strong><br>
-<sub>Starship Toolkit</sub><br>
+&nbsp;
 <a href="https://github.com/atoolz/starship-vscode-toolkit">
-<img src="https://img.shields.io/visual-studio-marketplace/i/andreahlert.starship-vscode-toolkit?style=flat-square&label=installs&color=f97316" alt="installs">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-st.svg" width="120" alt="Starship Toolkit">
 </a>
-</td>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/atoolz/hurl-vscode-toolkit/main/assets/icon.png" width="48"><br>
-<strong>Hu</strong><br>
-<sub>Hurl Toolkit</sub><br>
+&nbsp;
 <a href="https://github.com/atoolz/hurl-vscode-toolkit">
-<img src="https://img.shields.io/visual-studio-marketplace/i/andreahlert.hurl-vscode-toolkit?style=flat-square&label=installs&color=22c55e" alt="installs">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-hu.svg" width="120" alt="Hurl Toolkit">
 </a>
-</td>
-<td align="center" width="120">
-<img src="https://raw.githubusercontent.com/atoolz/turborepo-vscode-toolkit/main/assets/icon.png" width="48"><br>
-<strong>Tb</strong><br>
-<sub>Turborepo Toolkit</sub><br>
+&nbsp;
 <a href="https://github.com/atoolz/turborepo-vscode-toolkit">
-<img src="https://img.shields.io/visual-studio-marketplace/i/andreahlert.turborepo-vscode-toolkit?style=flat-square&label=installs&color=ef4444" alt="installs">
+<img src="https://raw.githubusercontent.com/atoolz/.github/main/assets/element-tb.svg" width="120" alt="Turborepo Toolkit">
 </a>
-</td>
-</tr>
-</table>
+</p>
 
 ---
 
