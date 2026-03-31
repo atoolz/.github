@@ -10,7 +10,7 @@
 
 ---
 
-## The Periodic Table of Developer Tools
+## The Periodic Table of Editor Toolkits
 
 <p align="center">
 <a href="https://github.com/atoolz/htmx-vscode-toolkit">
@@ -46,21 +46,99 @@
 </a>
 </p>
 
+Each toolkit brings IntelliSense, hover docs, validation, diagnostics, and snippets to tools that deserve proper editor support. Available on the [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/AToolZ).
+
 ---
 
-### What We Do
+## Browser DevTools
 
-We build **VS Code toolkits** for popular developer tools that lack proper editor support. Each toolkit provides:
+<table>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/htmx-devtools"><strong>htmx-devtools</strong></a>
+</td>
+<td>
+Browser DevTools extension for debugging HTMX applications. Inspect requests, monitor events, and debug swap operations in real time.
+</td>
+</tr>
+</table>
 
-- IntelliSense & completions
-- Hover documentation
-- Real-time validation & diagnostics
-- Snippets for common patterns
-- Tool-specific features (run buttons, visualizations, color previews)
+## Language Servers
 
-### Why?
+<table>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/kitty-lsp-toolkit"><strong>kitty-lsp</strong></a>
+</td>
+<td>
+LSP implementation for Kitty terminal configuration. Works with any editor that supports the Language Server Protocol.
+</td>
+</tr>
+</table>
 
-Great tools deserve great editor support. Many popular projects with tens of thousands of GitHub stars have fragmented or abandoned VS Code extensions. We fill those gaps with comprehensive, well-tested toolkits.
+## CLI Tools
+
+<table>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/tabra"><strong>tabra</strong></a>
+</td>
+<td>
+IDE-style terminal autocomplete powered by withfig specs. Tab. Complete. Ship.
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/telvar"><strong>telvar</strong></a>
+</td>
+<td>
+Zero-authoring developer portal. One binary, zero YAML, five minutes.
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/terraxi"><strong>terraxi</strong></a>
+</td>
+<td>
+Discover your cloud. Generate production-ready Terraform/OpenTofu code.
+</td>
+</tr>
+<tr>
+<td width="120" align="center">
+<a href="https://github.com/atoolz/turnis"><strong>turnis</strong></a>
+</td>
+<td>
+On-call, not on-everything. Open-source Slack-native on-call management.
+</td>
+</tr>
+</table>
+
+## Railway HTMX Starters
+
+One-click deploy templates for HTMX apps across 12 backend stacks:
+
+<table>
+<tr>
+<th>Stack</th>
+<th>Framework</th>
+<th>Template Engine</th>
+<th>Database</th>
+</tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-go-templ-echo-pg">Go</a></td><td>Echo</td><td>Templ</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-go-templ-chi-pg">Go</a></td><td>Chi</td><td>Templ</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-go-templ-fiber-pg">Go</a></td><td>Fiber</td><td>Templ</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-python-fastapi-jinja2-pg">Python</a></td><td>FastAPI</td><td>Jinja2</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-python-django-pg">Python</a></td><td>Django</td><td>Django Templates</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-java-spring-thymeleaf-pg">Java</a></td><td>Spring Boot</td><td>Thymeleaf</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-java-spring-thymeleaf-mysql">Java</a></td><td>Spring Boot</td><td>Thymeleaf</td><td>MySQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-rust-axum-askama-pg">Rust</a></td><td>Axum</td><td>Askama</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-node-express-ejs-pg">Node</a></td><td>Express</td><td>EJS</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-node-hono-jsx-pg">Node</a></td><td>Hono</td><td>JSX</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-ruby-rails8-pg">Ruby</a></td><td>Rails 8</td><td>ERB</td><td>PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/atoolz/railway-htmx-php-laravel-mysql">PHP</a></td><td>Laravel</td><td>Blade</td><td>MySQL</td></tr>
+</table>
+
+---
 
 ### Contributing
 
